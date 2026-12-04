@@ -1,0 +1,11 @@
+{
+  "name": "mini-buzon",
+  "version": "0.1.0",
+  "description": "Local-only demo: simulated AI agents send tasks to a mailbox, a person approves or rejects them.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test store.test.js"
+  }
+}
