@@ -23,3 +23,8 @@ Open http://127.0.0.1:3000. No dependencies to install (Node 18+).
 ## License
 
 MIT
+
+
+## Core (core/)
+
+`core/` has an append-only, crash-safe decision log with a hash chain, a rules engine (high-risk actions need two approvals), deterministic replay, and a failure-injection test suite. See `core/README.md`.
