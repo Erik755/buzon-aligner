@@ -1,0 +1,10 @@
+body{font-family:system-ui,sans-serif;background:#f4f4f6;margin:0}
+main{max-width:640px;margin:2rem auto;padding:0 1rem}
+.hint{color:#666}
+form{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1rem}
+input{padding:.4rem;flex:1;min-width:120px}
+ul{list-style:none;padding:0}
+li{background:#fff;border-radius:8px;padding:.8rem;margin-bottom:.6rem;box-shadow:0 1px 2px #0002}
+.status{font-size:.8rem;padding:.1rem .5rem;border-radius:99px;background:#eee}
+.approved{background:#cfeccf}.rejected{background:#f3cccc}
+small{color:#777;display:block;margin-top:.4rem}
