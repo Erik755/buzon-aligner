@@ -1,0 +1,8 @@
+{
+  "name": "buzon-aligner-core",
+  "version": "0.1.0",
+  "description": "Crash-safe, hash-chained decision log with a two-approval rule engine and deterministic replay. Made-up data, runs locally, no dependencies.",
+  "type": "module",
+  "scripts": { "test": "node --test test/*.test.js" },
+  "license": "MIT"
+}
